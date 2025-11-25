@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block titulo_pagina %}{{album.nombre}}{% endblock %}
+
+{% block contenido %}
+<div class="album_detalle">
+    <img class="album_foto"  src="{{ url_for('static', filename=album.img) }}" alt="{{ album.nombre }}">
+
+    <div class="album_descripcion">
+        <h2>{{ album.nombre }}</h2>
+        <p>Año de lanzamiento: {{ album.ano }}</p>
+        <p>Posición en Billboard: {{ album.posicion_billboard }}</p>
+        <p>Número de tracks: {{ album.tracks }}</p>
+        <p>Estilo: {{ album.estilo }}</p>
+    </div>
+</div>
+
+{% endblock %}

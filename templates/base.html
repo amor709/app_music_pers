@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/estilos.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+    <title>{% block titulo %}{{titulo}}{% endblock %}</title>
+</head>
+<body>
+    <header>
+        <p>PlayboiCarti.fm</p>
+    </header>
+
+    <h1>
+        {% block titulo_pagina %}Playboi Carti's music{% endblock %}
+    </h1>
+        
+    <main>
+        {% block contenido %} {% endblock %}
+    </main>
+    <footer>
+        <p>© 2025 - PlayboiCarti.fm. All rights reserved</p>
+    </footer>
+</body>
+</html>

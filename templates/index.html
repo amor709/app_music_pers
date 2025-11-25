@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block titulo %}{{ titulo }}{% endblock %}
+
+{% block contenido %}
+
+
+        <div class="bio_carti">
+            <div class="texto">
+            <p>Playboi Carti, nacido Jordan Terrell Carter el 13 de septiembre de 1996 en Atlanta, Georgia, es un rapero y productor conocido por su estilo único dentro del trap. Se hizo popular por su mezcla de melodías pegajosas y su enfoque experimental en el hip hop.</p>
+
+            <p>En 2017, Playboi Carti lanzó su álbum debut homónimo, que incluyó éxitos como "Magnolia" y "wokeuplikethis*". Su estilo único, influenciado por artistas como Lil Uzi Vert, lo convirtió en una figura destacada del rap underground y de la escena trap.</p>
+
+            <p>En 2020, Carti lanzó su segundo álbum, *Whole Lotta Red*, que, a pesar de la crítica mixta, debutó en el número 1 en el Billboard 200 y se consolidó como un éxito comercial. Canciones como "Sky" y "Go2DaMoon" fueron especialmente populares.</p>
+
+            <p>Además de su música, Playboi Carti ha influido en la moda urbana con su estilo único, siendo una figura clave en la estética del trap moderno. Su impacto va más allá de la música, marcando tendencias también en la cultura visual y de la moda.</p>
+            </div>
+            <div class="divider"></div>
+            <div class="fit_carti">
+                <img src="{{ url_for('static', filename='img/carti_concert.webp') }}" alt="carti_bio">
+            </div>
+        </div>
+
+        <div class="fila">
+            <div class="col">
+                <h2 class="izq">MUSIC</h2>
+                <a href="{{ url_for('album.get_albumes', id_album=2) }}">
+                    <img src="{{ url_for('static', filename='img/MUSIC.jpeg') }}" alt="music">
+                </a>
+            </div>
+
+            <div class="col">
+                <h2 class="cen">Whole Lotta Red</h2>
+                <a href="{{ url_for('album.get_albumes', id_album=1) }}">
+                    <img src="{{ url_for('static', filename='img/WLR.jpeg') }}" alt="wlr">
+                </a>
+            </div>
+
+            <div class="col">
+                <h2 class="der">Die Lit</h2>
+                <a href="{{ url_for('album.get_albumes', id_album=0) }}">
+                    <img src="{{ url_for('static', filename='img/DIELIT.jpg') }}" alt="dielit">
+                </a>
+            </div>
+        </div>
+      
+
+{% endblock %}
